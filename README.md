@@ -6,6 +6,12 @@
 
 ---
 
+## Quick Overview
+
+1. **Why It Was Required (Business Problem):** Winning in Formula 1 requires balancing Saturday qualifying pace with Sunday mechanical durability and racecraft. Teams need historical baselines across 74+ years and 1,100+ Grands Prix to separate driver overtaking skill from car advantage and allocate cost-cap R&D budgets effectively.
+2. **How It Was Found (Methodology & Pipeline):** Ingested and normalized 14 relational Ergast CSV tables in Python (Pandas) to export a unified `fact_race_results` dataset. Modeled advanced PostgreSQL queries for pole-to-win conversion rates, DNF root causes, and Racecraft Delta (`+/-`), then built a dynamic multi-era Power BI dashboard.
+3. **What It Found (Key Analytical Insights):** Lewis Hamilton leads all-time wins (>100) and podiums (>200); Ferrari leads constructors (~250 wins). Engine failures are the #1 historical DNF driver (>1,850 occurrences). Tracks like Indian GP (100%), Abu Dhabi (85%), and COTA (80%) heavily favor pole sitters, while Fernando Alonso leads career racecraft (`+559` net positions gained).
+4. **Business Benefits of the Data (Impact):** Guides circuit-specific qualifying vs. race trim setups on tracks with `>=80%` pole conversion, benchmarks midfield driver talent independently of car pace, and directs cost-cap R&D toward powertrain reliability.
 
 ---
 
